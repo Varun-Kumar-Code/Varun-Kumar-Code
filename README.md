@@ -10,10 +10,11 @@
   </p>
 -->
 
+<!--
 <p align="center">
   <img src="Imgs/ Profile Banner.png" alt="Varun Kumar R Profile Banner />
 </p>
-
+-->
 <!--Night Owl image-->
 <div>
   <img align="right" width="40%" src="https://owlbertsio-resized.s3.amazonaws.com/Popper.psd.full.png">
