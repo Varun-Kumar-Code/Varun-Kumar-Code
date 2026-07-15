@@ -15,10 +15,12 @@
   <img src="Imgs/ Profile Banner.png" alt="Varun Kumar R Profile Banner />
 </p>
 -->
-<!--Night Owl image-->
+
+<!--Night Owl image
 <div>
   <img align="right" width="40%" src="https://owlbertsio-resized.s3.amazonaws.com/Popper.psd.full.png">
 </div>
+-->
 
 > I'm passionate about technology, with expertise in UI/UX design, Python, Java, and web development. Driven by a fascination with innovation, I’m eager to shape the future as a developer and contribute to groundbreaking projects.
   <br>
