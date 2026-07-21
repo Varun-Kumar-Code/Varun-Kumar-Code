@@ -70,10 +70,10 @@
 </picture>
 <br />
 
-- 🔭 I’m currently working on a **Full-Stack E-commerce Website**  
-  [🔗 GitHub Repo](https://github.com/Varun-Kumar-Code/Full-Stack-E-commerce-Website)
+- 🔭 I’m currently working on a **ProComm**  
+  [🔗 GitHub Repo](https://github.com/Varun-Kumar-Code/ProComm)
 
-- 🌱 I’m currently learning **Java & Spring Boot**  
+- 🌱 I’m currently learning **AI, LLD & HLD**  
 
 - 👨‍💻 All of my projects are available at my **[Portfolio](https://varun-kumar.is-a.dev/)**  
 
