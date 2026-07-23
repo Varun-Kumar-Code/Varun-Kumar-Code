@@ -1,0 +1,17 @@
+<!-- Replace key parts in a new file named light.svg -->
+<!-- Background -->
+<rect width="1180" height="610" rx="32" fill="#FFFFFF"/>
+
+<!-- Panel -->
+<rect x="40" y="40" width="1100" height="530" rx="28" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+
+<!-- ASCII Gradient -->
+<linearGradient id="asciiGrad" ...>
+  <stop offset="0%" stop-color="#2563EB"/>
+  <stop offset="50%" stop-color="#06B6D4"/>
+  <stop offset="100%" stop-color="#10B981"/>
+</linearGradient>
+
+<!-- Text colors: #0F172A primary, #475569 secondary -->
+<!-- Terminal panel fill="#F1F5F9" -->
+<!-- Accent strokes use blue-cyan gradient -->
