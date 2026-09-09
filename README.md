@@ -10,7 +10,7 @@
   </p>
 -->
 
-
+<!--
 <p align="center">
   <img src="Imgs/ Profile Banner.png" alt="Varun Kumar R Profile Banner />
 </p>
