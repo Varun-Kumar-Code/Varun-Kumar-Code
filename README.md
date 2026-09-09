@@ -140,12 +140,13 @@
 
 ---
 
+<!--
 ## 💡 GitHub Contribution Graph
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Varun-Kumar-Code&theme=react-dark" alt="GitHub Contribution Graph" />
 </p>
-
+-->
 ---
 
 ## 🎯 Random Quote
@@ -167,9 +168,6 @@ If you like my work, consider giving me a ⭐ on [GitHub](https://github.com/Var
 </h2>
 
 <p align="center">
-  <a href="https://x.com/VarunKOfficial" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/twitter/twitter-original.svg" width="34"/>
-  </a>
   &nbsp;&nbsp&nbsp;
   <a href="https://www.linkedin.com/in/Varun-Kumar-in/" target="_blank">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="34"/>
