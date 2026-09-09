@@ -10,11 +10,11 @@
   </p>
 -->
 
-<!--
+
 <p align="center">
   <img src="Imgs/ Profile Banner.png" alt="Varun Kumar R Profile Banner />
 </p>
--->
+
 
 <!--Night Owl image
 <div>
@@ -146,8 +146,9 @@
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Varun-Kumar-Code&theme=react-dark" alt="GitHub Contribution Graph" />
 </p>
--->
+
 ---
+-->
 
 ## 🎯 Random Quote
 
