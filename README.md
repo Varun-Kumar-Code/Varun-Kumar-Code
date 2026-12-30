@@ -1,8 +1,8 @@
 <h1 align="center">👋Hi, I'm Varun Kumar <img src="Imgs/5UKD.gif" alt="GIF" width="40" height="40"> <!--<img src="https://Imgs/5UKD.gif" alt="GIF Intro" width="30">--></h1>
 
 <a href="https://varun-kumar.is-a.dev/">
-<img src="https://img.shields.io/badge/IT_Student-HITS-red?style=for-the-badge&logo=github&logoColor=white">
-<a>
+  <img src="https://img.shields.io/badge/Developer-React_%7C_Python-red?style=for-the-badge&logo=github&logoColor=white" alt="Developer - React | Python">
+</a>
 
 <!-- Add a Custom Banner (Optional) 
   <p align="center">
